@@ -40,6 +40,13 @@ slideshow-component .slideshow.banner {
   max-width: 54.5rem;
 }
 
+@media screen and (min-width: 992px) {
+  /* Leave room for the homepage heading when Raleway is unavailable. */
+  .index .slideshow[id$='__slideshow_wxEQrY'] .slideshow__text.banner__box {
+    max-width: 60rem;
+  }
+}
+
 .slideshow__text > * {
   max-width: 100%;
 }
