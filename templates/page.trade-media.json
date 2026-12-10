@@ -65,7 +65,9 @@
           "type": "heading",
           "settings": {
             "heading": "TRADE PORTAL",
-            "heading_size": "h1"
+            "heading_size": "h1",
+            "enable_heading_link": false,
+            "heading_link": ""
           }
         },
         "text_d7DPVd": {
@@ -96,6 +98,7 @@
         "text_d7DPVd",
         "button_YQ8NWr"
       ],
+      "disabled": true,
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "section_id": "",
@@ -114,13 +117,23 @@
           "type": "heading",
           "settings": {
             "heading": "MEDIA ASSETS",
-            "heading_size": "h1"
+            "heading_size": "h1",
+            "enable_heading_link": false,
+            "heading_link": ""
           }
         },
         "text_68WBK4": {
           "type": "text",
           "settings": {
-            "text": "<p>For all media enquiries, high resolution photography or logo requests, please contact our marketing team.</p>",
+            "text": "<p>For all media enquiries, please contact <a href=\"mailto:fiona.paul@missionestate.co.nz\" title=\"mailto:fiona.paul@missionestate.co.nz\">Marketing Manager Fiona Paul</a></p>",
+            "font_desk": 18,
+            "font_mob": 16
+          }
+        },
+        "text_trRyJY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For access to high resolution imagery, bottle shots and tasting notes please click this <a href=\"https://drive.google.com/drive/folders/1om9RN28_jyRmgfBS_XpsewRB_4tFJMrQ?usp=drive_link\" target=\"_blank\" title=\"https://drive.google.com/drive/folders/1om9RN28_jyRmgfBS_XpsewRB_4tFJMrQ?usp=drive_link\">link</a>.</p>",
             "font_desk": 18,
             "font_mob": 16
           }
@@ -128,10 +141,23 @@
         "button_X4hbBM": {
           "type": "button",
           "settings": {
-            "button_label": "CONTACT US",
-            "button_new_tab": false,
+            "button_label": "MISSION ESTATE WINERY EXPORT TRADE PRESENTER",
+            "button_new_tab": true,
             "simple_link1": false,
-            "button_link": "mailto:info@missionestate.co.nz",
+            "button_link": "https://cdn.shopify.com/s/files/1/0738/5327/2315/files/Export_Trade_Presenter_2026.pdf?v=1774513181",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        },
+        "button_zjYcYw": {
+          "type": "button",
+          "settings": {
+            "button_label": "MISSION ESTATE WINERY DOMESTIC TRADE PRESENTER",
+            "button_new_tab": true,
+            "simple_link1": false,
+            "button_link": "https://cdn.shopify.com/s/files/1/0738/5327/2315/files/Mission_Domestic_Trade_Presenter_Screen_Spreads__Final2026.pdf?v=1792372789",
             "button_style_secondary": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -142,7 +168,9 @@
       "block_order": [
         "heading_XGq9Ti",
         "text_68WBK4",
-        "button_X4hbBM"
+        "text_trRyJY",
+        "button_X4hbBM",
+        "button_zjYcYw"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
@@ -308,6 +336,7 @@
         "column_rmkKY7",
         "column_Yk7ewU"
       ],
+      "disabled": true,
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
         "section_id": "",
@@ -351,6 +380,7 @@
         },
         "button_3Fyy3L": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_label": "MISSION ESTATE WINERY EXPORT TRADE PRESENTER",
             "link_target": "_self",
@@ -371,7 +401,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "section_id": "",
-        "image": "shopify://shop_images/Mission_Sales_Team_Bigger_Size.png",
+        "image": "shopify://shop_images/Band-MIssion-Estate-2604-1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -394,7 +424,9 @@
           "type": "heading",
           "settings": {
             "heading": "SALES TEAM",
-            "heading_size": "h1"
+            "heading_size": "h1",
+            "enable_heading_link": false,
+            "heading_link": ""
           }
         },
         "text_6BRc3P": {
@@ -429,6 +461,8 @@
       "settings": {
         "image": "shopify://shop_images/team.jpg",
         "image_2": "shopify://shop_images/Mission_Sales_Team.png",
+        "enable_section_link": false,
+        "section_link": "",
         "image_overlay_opacity": 0,
         "image_height": "large",
         "desktop_content_position": "middle-center",
@@ -523,7 +557,7 @@
           "settings": {
             "image": "shopify://shop_images/florence-charvin-MISSION-Headshots-Emma-DSCF3670__2.jpg",
             "title": "<strong>Emma Stark</strong>",
-            "subtitle": "Sales & Marketing Coordinator",
+            "subtitle": "Trade Marketing Manager&nbsp;",
             "text": "<p>Emma's background in digital marketing, eCommerce and sales has given her a passion for both creative storytelling and data-driven decision making. She enjoys using sales insights to understand customer behaviour while developing marketing initiatives that build meaningful connections with brands.<br/><br/><strong>Email:</strong> <a href=\"mailto:emma.stark@missionestate.co.nz\" title=\"mailto:emma.stark@missionestate.co.nz\">emma.stark@missionestate.co.nz</a></p><p><strong>Mobile: </strong><a href=\"tel:0273639044\" title=\"tel:0273639044\">0273639044</a></p>",
             "simple_link1": false,
             "secondary_link1": false,
@@ -548,7 +582,7 @@
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
         "section_id": "",
-        "title": "Export",
+        "title": "",
         "heading_size": "h1",
         "title_alignment": "left",
         "image_width": "full",
@@ -600,7 +634,7 @@
           "settings": {
             "image": "shopify://shop_images/florence-charvin-MISSION-Headshots-Emma-DSCF3670__2.jpg",
             "title": "",
-            "subtitle": "<strong> EMMA STARK - AUCLAND</strong>",
+            "subtitle": "<strong>&nbsp;EMMA STARK - AUCLAND</strong>",
             "text": "<p><strong>Sales & Marketing Coordinator</strong></p>",
             "simple_link1": false,
             "secondary_link1": false,
@@ -622,7 +656,7 @@
             "image": "shopify://shop_images/Angela_Ward_Holmes_head_shot_0226.jpg",
             "title": "",
             "subtitle": "<strong>ANGELA WARD-HOLMES – AUCKLAND</strong>",
-            "text": "<p><a href=\"mailto:Angela.ward-holmes@missionestate.co.nz\"><span style=\"text-decoration:underline\">Angela.ward-holmes@missionestate.co.nz</span></a> | 021 540 610<br/><br/></p>",
+            "text": "<p><a href=\"mailto:Angela.ward-holmes@missionestate.co.nz\"><span style=\"text-decoration:underline\">Angela.ward-holmes@missionestate.co.nz</span></a> | 021 540 610<br/><br/>Angela has extensive wine industry experience across both the UK and New Zealand. Looking after the Auckland market, she enjoys building strong customer partnerships and working closely with customers to understand their needs. Angela holds the WSET Diploma in Wine and has a genuine interest in all aspects of wine, from vineyard to glass.</p>",
             "simple_link1": false,
             "secondary_link1": false,
             "button_1_url": "",
@@ -685,7 +719,7 @@
             "image": "shopify://shop_images/florence-charvin-MISSION-portraits-DSCF2975_copy2.jpg",
             "title": "",
             "subtitle": "<strong>RACHEL DENNIS – BAY OF PLENTY AND WAIKATO</strong>",
-            "text": "<p><a href=\"mailto:Rachel.dennis@missionestate.co.nz\"><span style=\"text-decoration:underline\">Rachel.dennis@missionestate.co.nz</span></a> | 021 540 679</p><p><br/>Rachel's longevity with Mission reflects her strong passion for the company and its wines. Her dedication and focus  on customer relationships have driven significant success,  both within her existing customer base and in generating new business.<br/></p>",
+            "text": "<p><a href=\"mailto:Rachel.dennis@missionestate.co.nz\"><span style=\"text-decoration:underline\">Rachel.dennis@missionestate.co.nz</span></a> | 021 540 679</p><p><br/>Rachel's longevity with Mission reflects her strong passion for the company and its wines. Her dedication and focus&nbsp;&nbsp;on customer relationships have driven significant success,&nbsp;&nbsp;both within her existing customer base and in generating new business.<br/></p>",
             "simple_link1": false,
             "secondary_link1": false,
             "button_1_url": "",
@@ -706,7 +740,28 @@
             "image": "shopify://shop_images/39c5277c-4b70-454b-8736-8dcbac583703.jpg",
             "title": "",
             "subtitle": "<strong>JOANNA DEMETRIOU - TARANAKI</strong>",
-            "text": "<p><a href=\"mailto:Joanna.demetriou@missionestate.co.nz\"><span style=\"text-decoration:underline\">Joanna.demetriou@missionestate.co.nz</span></a> | 021 492 204<br/><br/>From the home of the winery on the East Coast Joanna enjoys spreading the joy of our large variety of wines to the West Coast of Taranaki. Being with the company over a decade she enjoys sharing knowledge, award success & new exciting products</p>",
+            "text": "<p><a href=\"mailto:Joanna.demetriou@missionestate.co.nz\"><span style=\"text-decoration:underline\">Joanna.demetriou@missionestate.co.nz</span></a> | 021 492 204<br/><br/>From the home of the winery on the East Coast Joanna enjoys spreading the joy of our large variety of wines to the West Coast of Taranaki.&nbsp;Being with the company over a decade she enjoys sharing knowledge, award success & new exciting products</p>",
+            "simple_link1": false,
+            "secondary_link1": false,
+            "button_1_url": "",
+            "button_1_text": "",
+            "button1_bg_color": "#002855",
+            "button1_color": "#ffffff",
+            "primary_link2": false,
+            "button_2_url": "",
+            "button_class": "",
+            "button_2_text": "",
+            "button2_bg_color": "rgba(0,0,0,0)",
+            "button2_color": "#002855"
+          }
+        },
+        "column_8iyUn3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/florence-charvin-Catherine.jpg",
+            "title": "",
+            "subtitle": "<strong>CATHERINE HUNT - HAWKE'S BAY</strong>",
+            "text": "<p><a href=\"mailto:catherine.hunt@missionestate.co.nz\" title=\"mailto:catherine.hunt@missionestate.co.nz\">catherine.hunt@missionestate.co.nz</a> | 021 540 609<br/><br/>Catherine's love of good wine began while working in restaurants in the South of France, the start of a strong hospitality background. She has since built a varied career across sales, marketing, events, and business management. Today, she draws on this broad skill set to support existing and new customers, whilst growing partnerships and adding value. Catherine is supportive and endlessly enthusiastic, committed to helping her customers succeed with strong sell-through and her excellent customer service.<br/><br/></p>",
             "simple_link1": false,
             "secondary_link1": false,
             "button_1_url": "",
@@ -729,17 +784,18 @@
         "column_jKKGkC",
         "column_6XJRrG",
         "column_WAh6n7",
-        "column_UxYEpK"
+        "column_UxYEpK",
+        "column_8iyUn3"
       ],
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
         "section_id": "",
-        "title": "Domestic",
-        "heading_size": "h0",
+        "title": "DOMESTIC MARKET SALES REPRESENTATIVES",
+        "heading_size": "h1",
         "title_alignment": "left",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 5,
+        "columns_desktop": 3,
         "desktop_layout": "grid",
         "slider_controls_position": "bottom_with_pagination",
         "slider_arrow_color": "#002855",
